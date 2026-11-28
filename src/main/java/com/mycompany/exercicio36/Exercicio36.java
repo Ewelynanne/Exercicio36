@@ -11,7 +11,7 @@ public class Exercicio36 {
             
             // Leitura dos 20 números
             for (int i = 0; i < 20; i++) {
-                System.out.print("Digite um numero inteiro: ");
+                System.out.print("Digite um numero inteiro: "); 
                 numeros[i] = sc.nextInt();
             }
             
